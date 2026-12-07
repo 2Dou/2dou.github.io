@@ -11,10 +11,10 @@
 </defs>
 <rect width="100%" height="100%" fill="#FFFFFF"/>
 <text x="8" y="14" fill="#203958" font-family="Arial" font-size="11" font-weight="bold">Orz The Way</text>
-<text x="293" y="14" text-anchor="end" fill="#203958" font-family="Arial" font-size="8">Runner · 5,668.6 km</text>
+<text x="293" y="14" text-anchor="end" fill="#203958" font-family="Arial" font-size="8">Runner · 5,771.3 km</text>
 <g data-year="2026" transform="translate(0,24)" fill="#EBEDF0">
 <text x="8" y="8" fill="#203958" font-family="Arial" font-size="8">2026</text>
-<text data-role="year-distance" x="293" y="8" text-anchor="end" fill="#203958" font-family="Arial" font-size="7">1,695.5 km</text>
+<text data-role="year-distance" x="293" y="8" text-anchor="end" fill="#203958" font-family="Arial" font-size="7">1,798.3 km</text>
 <text x="28" y="17" fill="#203958" font-family="Arial" font-size="5">Jan</text>
 <text x="53" y="17" fill="#203958" font-family="Arial" font-size="5">Feb</text>
 <text x="73" y="17" fill="#203958" font-family="Arial" font-size="5">Mar</text>
@@ -346,25 +346,25 @@
 <rect x="253" y="46" width="4" height="4" rx="0.8" fill="#A5D35A"><title>2026-11-13 10.1 km</title></rect>
 <rect x="253" y="51" width="4" height="4" rx="0.8"><title>2026-11-14</title></rect>
 <rect x="258" y="21" width="4" height="4" rx="0.8"><title>2026-11-15</title></rect>
-<rect x="258" y="26" width="4" height="4" rx="0.8"><title>2026-11-16</title></rect>
-<rect x="258" y="31" width="4" height="4" rx="0.8"><title>2026-11-17</title></rect>
+<rect x="258" y="26" width="4" height="4" rx="0.8" fill="#A6D359"><title>2026-11-16 10.2 km</title></rect>
+<rect x="258" y="31" width="4" height="4" rx="0.8" fill="#A7D259"><title>2026-11-17 10.3 km</title></rect>
 <rect x="258" y="36" width="4" height="4" rx="0.8"><title>2026-11-18</title></rect>
-<rect x="258" y="41" width="4" height="4" rx="0.8"><title>2026-11-19</title></rect>
-<rect x="258" y="46" width="4" height="4" rx="0.8"><title>2026-11-20</title></rect>
+<rect x="258" y="41" width="4" height="4" rx="0.8" fill="#A2D35A"><title>2026-11-19 9.9 km</title></rect>
+<rect x="258" y="46" width="4" height="4" rx="0.8" fill="#41C25C"><title>2026-11-20 5.0 km</title></rect>
 <rect x="258" y="51" width="4" height="4" rx="0.8"><title>2026-11-21</title></rect>
-<rect x="263" y="21" width="4" height="4" rx="0.8"><title>2026-11-22</title></rect>
-<rect x="263" y="26" width="4" height="4" rx="0.8"><title>2026-11-23</title></rect>
-<rect x="263" y="31" width="4" height="4" rx="0.8"><title>2026-11-24</title></rect>
+<rect x="263" y="21" width="4" height="4" rx="0.8" fill="#6DCA5B"><title>2026-11-22 7.3 km</title></rect>
+<rect x="263" y="26" width="4" height="4" rx="0.8" fill="#A4D35A"><title>2026-11-23 10.0 km</title></rect>
+<rect x="263" y="31" width="4" height="4" rx="0.8" fill="#6CCA5B"><title>2026-11-24 7.2 km</title></rect>
 <rect x="263" y="36" width="4" height="4" rx="0.8"><title>2026-11-25</title></rect>
-<rect x="263" y="41" width="4" height="4" rx="0.8"><title>2026-11-26</title></rect>
+<rect x="263" y="41" width="4" height="4" rx="0.8" fill="#68C95B"><title>2026-11-26 7.0 km</title></rect>
 <rect x="263" y="46" width="4" height="4" rx="0.8"><title>2026-11-27</title></rect>
 <rect x="263" y="51" width="4" height="4" rx="0.8"><title>2026-11-28</title></rect>
-<rect x="268" y="21" width="4" height="4" rx="0.8"><title>2026-11-29</title></rect>
+<rect x="268" y="21" width="4" height="4" rx="0.8" fill="#D5C64B"><title>2026-11-29 15.1 km</title></rect>
 <rect x="268" y="26" width="4" height="4" rx="0.8"><title>2026-11-30</title></rect>
-<rect x="268" y="31" width="4" height="4" rx="0.8"><title>2026-12-01</title></rect>
+<rect x="268" y="31" width="4" height="4" rx="0.8" fill="#A7D259"><title>2026-12-01 10.3 km</title></rect>
 <rect x="268" y="36" width="4" height="4" rx="0.8"><title>2026-12-02</title></rect>
 <rect x="268" y="41" width="4" height="4" rx="0.8"><title>2026-12-03</title></rect>
-<rect x="268" y="46" width="4" height="4" rx="0.8"><title>2026-12-04</title></rect>
+<rect x="268" y="46" width="4" height="4" rx="0.8" fill="#A7D259"><title>2026-12-04 10.3 km</title></rect>
 <rect x="268" y="51" width="4" height="4" rx="0.8"><title>2026-12-05</title></rect>
 <rect x="273" y="21" width="4" height="4" rx="0.8"><title>2026-12-06</title></rect>
 <rect x="273" y="26" width="4" height="4" rx="0.8"><title>2026-12-07</title></rect>
